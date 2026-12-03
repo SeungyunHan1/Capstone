@@ -1,0 +1,5 @@
+# 원자료와 개인 단위 자료는 올리지 않는다
+upload/*.zip
+work/objective_flags.csv
+__pycache__/
+*.pyc
